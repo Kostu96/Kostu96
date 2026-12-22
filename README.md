@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Konstanty 👋
 
-<!--
-**Kostu96/Kostu96** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+C++ software engineer from Gdańsk, Poland.
 
-Here are some ideas to get you started:
+In my free time I build things close to the metal, mostly to learn how they work:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🖥️ **Operating systems**: hobby kernels written from scratch
+- 🕹️ **Emulators**: retro CPUs and consoles
+- 🎨 **Graphics**: renderers built on Vulkan and OpenGL
+- 🎮 **Game engines** and small games made with them
+- 🧩 **Programming languages**: interpreters and assemblers
+
+This is my personal account for hobby projects.
+My work at Intel happens on [@KonstantyMisiak](https://github.com/KonstantyMisiak).
